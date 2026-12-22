@@ -1,0 +1,22 @@
+src/features/vim/engine.ts
+  s_13867ba2e37926::t_77708e1eae1685 466-467,469
+  s_13867ba2e37926::t_7c76e71f1b9e22 412-413
+src/features/vim/__tests__/vim.test.ts
+  s_13867ba2e37926::t_d26bed68df0944 702-725
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c8dd775b0e9fdd61a46dc3474b1fcbd7c4e006f5",
+  "prompts": {},
+  "sessions": {
+    "s_13867ba2e37926": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "504b861d-c3de-4d5d-8c89-eb90627bc1b6",
+        "model": "deepseek-v4-flash"
+      },
+      "human_author": "skyitachi <skbysp@gmail.com>"
+    }
+  }
+}
