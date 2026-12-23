@@ -1,0 +1,18 @@
+src/editor/core/cm/imeCommit.ts
+  h_5a1c62fd74efa2 45-54,57
+src/features/vim/__tests__/vim.test.ts
+  h_5a1c62fd74efa2 19-20,788-1055
+src/features/vim/engine.ts
+  h_5a1c62fd74efa2 13,286-311,319,337,382,526
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d08c2f060ba01c89dd6ed5fc33e7c1ecae2f28e6",
+  "prompts": {},
+  "humans": {
+    "h_5a1c62fd74efa2": {
+      "author": "skyitachi <skbysp@gmail.com>"
+    }
+  }
+}
