@@ -1,0 +1,43 @@
+src/features/vim/__tests__/vim.test.ts
+  s_84eec765d9cc8c::t_f819f19d6d017e 692,699
+  s_84eec765d9cc8c::t_5bec0fd4f174e8 760
+  s_84eec765d9cc8c::t_679c6567a8ee49 765-1064
+  s_84eec765d9cc8c::t_989af639301f06 743,751,753-754
+  s_84eec765d9cc8c::t_ca7e00f04cd8f2 698
+src/features/vim/engine.ts
+  s_84eec765d9cc8c::t_c84c3247334611 145-151
+  s_84eec765d9cc8c::t_97e480acd82bde 77-78,84-94,96-99,341
+  s_84eec765d9cc8c::t_04cccea809b69f 248-253
+  s_84eec765d9cc8c::t_04598072abd4ac 159-167,170-175,192-195,197-199
+  s_84eec765d9cc8c::t_9be302cc08396f 283-301,304-306
+  s_84eec765d9cc8c::t_47f5ba5332278f 196
+  s_84eec765d9cc8c::t_83fb29baf28d90 219-222,240-243
+  s_84eec765d9cc8c::t_4e54460d2fb512 348-349,364-366,375-376,378,384,386-387,392,394-395,407-426,429
+  s_84eec765d9cc8c::t_05bb04427e361c 130
+  s_84eec765d9cc8c::t_deb666b0c4c8b0 313,345,379
+  s_84eec765d9cc8c::t_6a7b24fa6dbef2 327
+  s_84eec765d9cc8c::t_7a5e1c1cbd74ba 307-312
+  s_84eec765d9cc8c::t_712beeac110d10 314
+  s_84eec765d9cc8c::t_0bb118c9f1dd68 342-344
+  s_84eec765d9cc8c::t_39d235fcf53b51 346-347
+  s_84eec765d9cc8c::t_e3d5113784db0d 382-383
+  s_84eec765d9cc8c::t_e8f24cff3a3470 385
+  s_84eec765d9cc8c::t_d34d892f0e8055 427-428
+  s_84eec765d9cc8c::t_01b446f678b19f 430-432
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2a362ae3a94d3e3a4c76e9b793992e138a744d75",
+  "prompts": {},
+  "sessions": {
+    "s_84eec765d9cc8c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b42847fd-b09e-49b1-9045-ff1a5156fe98",
+        "model": "deepseek-v4-flash"
+      },
+      "human_author": "skyitachi <skbysp@gmail.com>"
+    }
+  }
+}
